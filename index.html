@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qabul 2026 — Universitet Qabul Jarayoni Axborot Portali</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigatsiya -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Uni<span>Qabul</span> 2026</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Bosh sahifa</a></li>
+                    <li><a href="#directions">Yo‘nalishlar</a></li>
+                    <li><a href="#stages">Qabul bosqichlari</a></li>
+                    <li><a href="#documents">Hujjatlar</a></li>
+                    <li><a href="#apply">Onlayn ariza</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Asosiy ekran (Hero) -->
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <div class="container hero-content">
+                <span class="hero-badge">2026–2027 o‘quv yili uchun qabul</span>
+                <h1>Kelajagingizni Bizning Universitetda Boshlang</h1>
+                <p>Bakalavriat va magistratura yo‘nalishlari, qabul kvotalari, o‘tish ballari hamda onlayn hujjat topshirish portali.</p>
+                <div class="hero-btns">
+                    <a href="#apply" class="btn btn-primary">Onlayn ariza topshirish</a>
+                    <a href="#directions" class="btn btn-light-outline">Yo‘nalishlarni ko‘rish</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistika -->
+    <section class="stats-bar">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <h3>25+</h3>
+                <p>Ta’lim yo‘nalishlari</p>
+            </div>
+            <div class="stat-item">
+                <h3>1 850</h3>
+                <p>Umumiy qabul kvotasi</p>
+            </div>
+            <div class="stat-item">
+                <h3>420</h3>
+                <p>Davlat granti o‘rinlari</p>
+            </div>
+            <div class="stat-item">
+                <h3>24/7</h3>
+                <p>Onlayn qabul tizimi</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ta'lim yo'nalishlari -->
+    <section id="directions" class="section">
+        <div class="container">
+            <h2 class="section-title">Ta’lim Yo‘nalishlari va Kvotalar</h2>
+            <p class="section-subtitle">O‘zingizga mos mutaxassislikni tanlang va o‘tish ballari bilan tanishing</p>
+
+            <!-- Filtrlash tugmalari -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Barcha yo‘nalishlar</button>
+                <button class="filter-btn" data-filter="it">IT va Texnologiya</button>
+                <button class="filter-btn" data-filter="economics">Iqtisodiyot</button>
+                <button class="filter-btn" data-filter="pedagogy">Pedagogika</button>
+            </div>
+
+            <div class="directions-grid" id="directionsGrid">
+                <!-- 1-yo'nalish -->
+                <div class="dir-card" data-category="it">
+                    <div class="dir-header">
+                        <span class="badge badge-it">IT va Texnologiya</span>
+                        <span class="code">60610100</span>
+                    </div>
+                    <h3>Kompyuter injiniringi (AT-Servis)</h3>
+                    <p>Dasturlash, tarmoq texnologiyalari, sun’iy intellekt va kiberxavfsizlik asoslari.</p>
+                    <ul class="dir-meta">
+                        <li><strong>Ta’lim shakli:</strong> Kunduzgi / Sirtqi</li>
+                        <li><strong>Kvota:</strong> 150 o‘rin (45 grant)</li>
+                        <li><strong>O‘tish bali (2025):</strong> 148.5 ball</li>
+                        <li><strong>Kontrakt summasi:</strong> 11 200 000 so‘m</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block select-dir-btn" data-dir="Kompyuter injiniringi (60610100)">Ariza topshirish</button>
+                </div>
+
+                <!-- 2-yo'nalish -->
+                <div class="dir-card" data-category="it">
+                    <div class="dir-header">
+                        <span class="badge badge-it">IT va Texnologiya</span>
+                        <span class="code">60610200</span>
+                    </div>
+                    <h3>Axborot xavfsizligi</h3>
+                    <p>Axborot tizimlarini himoyalash, kriptografiya va tarmoq xavfsizligi mutaxassisligi.</p>
+                    <ul class="dir-meta">
+                        <li><strong>Ta’lim shakli:</strong> Kunduzgi</li>
+                        <li><strong>Kvota:</strong> 100 o‘rin (35 grant)</li>
+                        <li><strong>O‘tish bali (2025):</strong> 156.0 ball</li>
+                        <li><strong>Kontrakt summasi:</strong> 11 800 000 so‘m</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block select-dir-btn" data-dir="Axborot xavfsizligi (60610200)">Ariza topshirish</button>
+                </div>
+
+                <!-- 3-yo'nalish -->
+                <div class="dir-card" data-category="economics">
+                    <div class="dir-header">
+                        <span class="badge badge-econ">Iqtisodiyot</span>
+                        <span class="code">60310100</span>
+                    </div>
+                    <h3>Raqamli iqtisodiyot</h3>
+                    <p>Moliya tahlili, elektron tijorat, biznes jarayonlarini avtomatlashtirish.</p>
+                    <ul class="dir-meta">
+                        <li><strong>Ta’lim shakli:</strong> Kunduzgi / Sirtqi</li>
+                        <li><strong>Kvota:</strong> 120 o‘rin (25 grant)</li>
+                        <li><strong>O‘tish bali (2025):</strong> 142.3 ball</li>
+                        <li><strong>Kontrakt summasi:</strong> 10 500 000 so‘m</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block select-dir-btn" data-dir="Raqamli iqtisodiyot (60310100)">Ariza topshirish</button>
+                </div>
+
+                <!-- 4-yo'nalish -->
+                <div class="dir-card" data-category="pedagogy">
+                    <div class="dir-header">
+                        <span class="badge badge-ped">Pedagogika</span>
+                        <span class="code">60111800</span>
+                    </div>
+                    <h3>Xorijiy til va adabiyoti (Ingliz tili)</h3>
+                    <p>Zamonaviy o‘qitish metodikasi, tarjimashunoslik va lingvistika.</p>
+                    <ul class="dir-meta">
+                        <li><strong>Ta’lim shakli:</strong> Kunduzgi</li>
+                        <li><strong>Kvota:</strong> 140 o‘rin (40 grant)</li>
+                        <li><strong>O‘tish bali (2025):</strong> 151.8 ball</li>
+                        <li><strong>Kontrakt summasi:</strong> 9 800 000 so‘m</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block select-dir-btn" data-dir="Xorijiy til va adabiyoti (60111800)">Ariza topshirish</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qabul bosqichlari -->
+    <section id="stages" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Qabul Jarayoni Bosqichlari</h2>
+            <p class="section-subtitle">Abituriyentlar uchun 4 ta asosiy qadam</p>
+            <div class="stages-grid">
+                <div class="stage-box">
+                    <div class="stage-num">01</div>
+                    <h3>Onlayn ro‘yxatdan o‘tish</h3>
+                    <p>20-iyundan 20-iyulgacha portal orqali shaxsiy ma’lumotlar va yo‘nalishni tanlang.</p>
+                </div>
+                <div class="stage-box">
+                    <div class="stage-num">02</div>
+                    <h3>Hujjatlarni tekshirish</h3>
+                    <p>Qabul komissiyasi 24 soat ichida hujjatlaringizni ko‘rib chiqib, ruxsatnoma beradi.</p>
+                </div>
+                <div class="stage-box">
+                    <div class="stage-num">03</div>
+                    <h3>Kirish imtihonlari</h3>
+                    <p>1-avgustdan 15-avgustgacha mutaxassislik fanlaridan test sinovlari o‘tkaziladi.</p>
+                </div>
+                <div class="stage-box">
+                    <div class="stage-num">04</div>
+                    <h3>Mandat va shartnoma</h3>
+                    <p>Yakuniy natijalar e’lon qilingach, shaxsiy kabinetdan shartnoma yuklab olinadi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kerakli hujjatlar va Ball kalkulyatori -->
+    <section id="documents" class="section">
+        <div class="container doc-calc-grid">
+            <div class="doc-box">
+                <h2>Kerakli Hujjatlar Ro‘yxati</h2>
+                <p>Qabul komissiyasiga quyidagi hujjatlarning elektron nusxasi taqdim etiladi:</p>
+                <ul class="doc-list">
+                    <li>✅ Fuqarolik pasporti yoki ID-karta ma’lumotlari</li>
+                    <li>✅ Umumiy o‘rta ta’lim (11-sinf) shahodatnomasi yoki kollej/litsey diplomi</li>
+                    <li>✅ 3.5 x 4.5 sm o‘lchamdagi rangli elektron fotosurat</li>
+                    <li>✅ Agar mavjud bo‘lsa — til bilish sertifikati (IELTS, CEFR)</li>
+                    <li>✅ Imtiyoz huquqini beruvchi hujjat (olimpiada g‘olibi va b.)</li>
+                </ul>
+            </div>
+
+            <div class="calc-box">
+                <h2>Ballarni Hisoblash Kalkulyatori</h2>
+                <p>To‘g‘ri javoblar sonini kiriting va taxminiy balingizni bilib oling:</p>
+                <div class="form-group">
+                    <label for="sub1">1-asosiy fan (har biri 3.1 ball, maks 30 ta):</label>
+                    <input type="number" id="sub1" min="0" max="30" value="22">
+                </div>
+                <div class="form-group">
+                    <label for="sub2">2-asosiy fan (har biri 2.1 ball, maks 30 ta):</label>
+                    <input type="number" id="sub2" min="0" max="30" value="20">
+                </div>
+                <div class="form-group">
+                    <label for="sub3">Majburiy fanlar jami (har biri 1.1 ball, maks 30 ta):</label>
+                    <input type="number" id="sub3" min="0" max="30" value="24">
+                </div>
+                <div class="score-result">
+                    <span>Umumiy to‘plangan ball:</span>
+                    <strong id="calculatedScore">136.6 ball</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Onlayn ariza topshirish -->
+    <section id="apply" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Onlayn Ariza Topshirish</h2>
+            <p class="section-subtitle">Ma’lumotlaringizni to‘ldiring va abituriyent ID raqamini oling</p>
+
+            <div class="apply-wrapper">
+                <form id="admissionForm" class="apply-form">
+                    <div class="form-group">
+                        <label for="applicantName">Abituriyent F.I.Sh *</label>
+                        <input type="text" id="applicantName" placeholder="Masalan: Nematov Azizbek Botirjon o'g'li" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Telefon raqam *</label>
+                            <input type="tel" id="phone" placeholder="+998 90 123 45 67" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="passport">Pasport / ID seriya va raqami *</label>
+                            <input type="text" id="passport" placeholder="AD 1234567" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="directionSelect">Ta’lim yo‘nalishi *</label>
+                            <select id="directionSelect">
+                                <option value="Kompyuter injiniringi (60610100)">Kompyuter injiniringi (60610100)</option>
+                                <option value="Axborot xavfsizligi (60610200)">Axborot xavfsizligi (60610200)</option>
+                                <option value="Raqamli iqtisodiyot (60310100)">Raqamli iqtisodiyot (60310100)</option>
+                                <option value="Xorijiy til va adabiyoti (60111800)">Xorijiy til va adabiyoti (60111800)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="studyForm">Ta’lim shakli</label>
+                            <select id="studyForm">
+                                <option value="Kunduzgi">Kunduzgi</option>
+                                <option value="Sirtqi">Sirtqi</option>
+                                <option value="Kechki">Kechki</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Arizani yuborish</button>
+                </form>
+
+                <div id="applyResult" class="apply-result hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>UniQabul 2026</h3>
+                <p>Universitet qabul komissiyasi rasmiy axborot va ro‘yxatga olish portali.</p>
+            </div>
+            <div>
+                <h4>Qabul komissiyasi</h4>
+                <p>Ishonch telefoni: +998 (71) 202-26-26</p>
+                <p>Email: qabul@university.uz</p>
+            </div>
+            <div>
+                <h4>Ish tartibi</h4>
+                <p>Dushanba – Shanba: 09:00 dan 18:00 gacha</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Universitet Qabul Portali. Bajaruvchi: Nematov Azizbek Botirjon o‘g‘li (KI_25-03)</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
